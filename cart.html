@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart | Shopifya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Shopifya.</div>
+        <a href="index.html" style="font-weight:bold"><i class="fa-solid fa-arrow-left"></i> Continue Shopping</a>
+    </nav>
+
+    <div class="cart-wrapper">
+        <div class="cart-list">
+            <h2 style="margin-bottom: 2rem;">My Shopping Bag</h2>
+
+            <div class="cart-item">
+                <img src="images/image1.jpeg" alt="Product">
+                <div class="item-info">
+                    <h4>Wireless Noise Cancelling</h4>
+                    <p style="color:#64748b; font-size:0.9rem">Color: Black</p>
+                <div class="qty-selector">
+                    <button class="qty-btn" onclick="updateQty(this, -1)">-</button>
+                    <span id="qty-val">1</span>
+                    <button class="qty-btn" onclick="updateQty(this, 1)">+</button>
+                </div>
+                </div>
+                <div class="item-price-display">$299.99</div>
+                <i class="fa-solid fa-trash-can btn-remove" onclick="removeCartItem(this)"></i>
+            </div>
+
+            <div class="cart-item">
+                <img src="images/image2.jpeg" alt="Product">
+                <div class="item-info">
+                    <h4>Smart Fitness Series 7</h4>
+                    <p style="color:#64748b; font-size:0.9rem">Color: Space Grey</p>
+                    <div class="qty-selector">
+                        <button class="qty-btn">-</button>
+                        <span>1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+                <div class="item-price-display">$249.99</div>
+                <i class="fa-solid fa-trash-can btn-remove" onclick="removeCartItem(this)"></i>
+            </div>
+        </div>
+
+        <div class="cart-summary-box">
+            <h3 style="margin-bottom: 1.5rem">Order Summary</h3>
+            
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>Calculated at checkout</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span style="color: green">Free</span>
+            </div>
+            
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <span id="final-total">$549.98</span>
+            </div>
+            
+            <button class="btn-checkout" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+            <div style="text-align: center; margin-top: 1rem; font-size: 0.8rem; color: #94a3b8;">
+                <i class="fa-solid fa-lock"></i> Secure Checkout
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

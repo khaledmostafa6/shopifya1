@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopifya | Premium Electronics Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="logo">Shopifya.</div>
+        
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <div class="icon-box" onclick="alert('Wishlist page coming soon!')">
+                <i class="fa-regular fa-heart"></i>
+            </div>
+            
+            <div class="icon-box" onclick="window.location.href='cart.html'">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+
+            <div class="auth-buttons">
+                <button id="login-btn-area" class="btn-nav-login" onclick="window.location.href='login.html'">Login</button>
+                <button id="logout-btn-area" class="btn-nav-logout hidden" onclick="performLogout()">
+                    <i class="fa-solid fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Next Gen <br> Technology.</h1>
+            <p>Experience the future today with our curated collection of premium gadgets and accessories.</p>
+            <button class="btn-hero" onclick="document.getElementById('products-area').scrollIntoView({behavior: 'smooth'})">
+                Shop Collection <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+        <div class="hero-visuals">
+            <img src="images/image1.jpeg" alt="Product 1">
+            <img src="images/image2.jpeg" alt="Product 2">
+            <img src="images/image3.jpeg" alt="Product 3">
+            <img src="images/image4.jpeg" alt="Product 4">
+        </div>
+    </header>
+
+    <section id="products-area" class="products">
+        <div class="section-header">
+            <h2>Trending Now</h2>
+            <p style="color:var(--secondary-color)">Handpicked for you</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="wishlist-icon" onclick="toggleWishlist(this)">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <img src="images/image1.jpeg" alt="Headphones">
+                <div class="product-details">
+                    <h3>Wireless Noise Cancelling</h3>
+                    <p style="color:gray; font-size:0.9rem">AudioTech Pro</p>
+                    <div class="product-meta">
+                        <span class="price">$299.99</span>
+                        <button class="btn-add-cart" onclick="addToCart()">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="wishlist-icon" onclick="toggleWishlist(this)">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <img src="images/image2.jpeg" alt="Watch">
+                <div class="product-details">
+                    <h3>Smart Fitness Series 7</h3>
+                    <p style="color:gray; font-size:0.9rem">FitLife Inc.</p>
+                    <div class="product-meta">
+                        <span class="price">$249.99</span>
+                        <button class="btn-add-cart" onclick="addToCart()">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="wishlist-icon" onclick="toggleWishlist(this)">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <img src="images/image3.jpeg" alt="Coffee">
+                <div class="product-details">
+                    <h3>Barista Coffee Maker</h3>
+                    <p style="color:gray; font-size:0.9rem">HomeBrew</p>
+                    <div class="product-meta">
+                        <span class="price">$189.99</span>
+                        <button class="btn-add-cart" onclick="addToCart()">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="wishlist-icon" onclick="toggleWishlist(this)">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <img src="images/image4.jpeg" alt="PC">
+                <div class="product-details">
+                    <h3>Ultimate Gaming PC</h3>
+                    <p style="color:gray; font-size:0.9rem">Alienware</p>
+                    <div class="product-meta">
+                        <span class="price">$1499.00</span>
+                        <button class="btn-add-cart" onclick="addToCart()">Add +</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Shopifya.</h3>
+                <p>Your destination for quality <br>tech and lifestyle products.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#">All Products</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Discounts</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Shopifya Inc. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
